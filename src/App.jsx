@@ -17,15 +17,17 @@ function App() {
 
   return (
     <>
-      {/* <h1>Welcome to react hooks</h1>
+      <h1>Welcome to react hooks</h1>
       <h2>Number Example</h2>
-      <NumberExample /> */}
+      <NumberExample />
 
       {/* <h2>String Example</h2>
       <StringExample /> */}
 
-      <h2>Boolean Example</h2>
-      <BooleanExample />
+      {/* <h2>Boolean Example</h2>
+      <BooleanExample /> */}
+
+
     </>
   )
 }

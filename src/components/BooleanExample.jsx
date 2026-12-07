@@ -4,6 +4,7 @@ import { useState } from 'react'
 const BooleanExample = () => {
     const [showPassword,setshowPassword]=useState(false);
     const [like, setLike]=useState(false);
+    const [isLogin, setIsLogin] = useState(false);
   return (
     <div>
        <div className="container">
@@ -24,6 +25,21 @@ const BooleanExample = () => {
             </button>
         </div>
        </div>
+       <div className="container mt-4">
+            <div className="row">
+
+                <h2>Login / Logout</h2>
+
+                <h4>Status: {isLogin ? "Logged In" : "Logged Out"}</h4>
+
+                <button
+                    className="btn btn-success col-md-3"
+                    onClick={() => setIsLogin(!isLogin)}>
+                    {isLogin ? "Logout" : "Login"}
+                </button>
+
+            </div>
+        </div>
     </div>
   )
 }

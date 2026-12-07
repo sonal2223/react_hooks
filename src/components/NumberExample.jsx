@@ -5,6 +5,9 @@ const NumberExample = () => {
     const [count, setCount] = useState(0);
     const [quantity, setQuantity] =useState(1);
     const [price, setPrice] =useState(100);
+    const [age, setAge] = useState(22);
+    
+
   return (
     <div>
         <h2>Example Counter</h2>
@@ -41,6 +44,23 @@ const NumberExample = () => {
                         -
                     </button>
                 </div>
+
+                <div className="container mt-4">
+            <div className="row">
+
+                <h2>Change Age</h2>
+                <h4>My Age is: {age}</h4>
+
+                <button
+                    className="btn btn-primary col-md-3"
+                    onClick={() => setAge(23)}>
+                    Change Age
+                </button>
+
+            </div>
+        </div>
+
+        
             </div>
         </div>
     </div>
