@@ -3,6 +3,15 @@ import './App.css'
 import NumberExample from './components/NumberExample'
 import StringExample from './components/StringExample'
 import BooleanExample from './components/BooleanExample'
+import BooleanLightDarkMode from './components/BooleanLightDarkMode'
+import DisplayListArray from './components/DisplayListArray'
+import AddListArray from './components/AddListArray'
+import RemoveListArray from './components/RemoveListArray'
+import StudentDetailsObject from './components/StudentDetailsObject'
+import UpdateStudentData from './components/UpdateStudentData'
+import UpdateEmployeeData from './components/UpdateEmployeeData'
+import InputeState from './components/InputeState'
+import SearchInput from './components/SearchInput'
 
 function App() {
  //what is useState in react?
@@ -17,9 +26,9 @@ function App() {
 
   return (
     <>
-      <h1>Welcome to react hooks</h1>
+      {/* <h1>Welcome to react hooks</h1>
       <h2>Number Example</h2>
-      <NumberExample />
+      <NumberExample /> */}
 
       {/* <h2>String Example</h2>
       <StringExample /> */}
@@ -27,7 +36,27 @@ function App() {
       {/* <h2>Boolean Example</h2>
       <BooleanExample /> */}
 
+      {/* <h2>BooleanLightDarkMode Example</h2>
+      <BooleanLightDarkMode/> */}
 
+     {/* <h3>DisplayListArray</h3>
+     <DisplayListArray/> */}
+
+      {/* <h2>AddListArray</h2>
+      <AddListArray/> */}
+       
+       {/* <h2>RemoveListArray</h2>
+      <RemoveListArray/> */}
+
+{/* <StudentDetailsObject/> */}
+
+{/* <UpdateStudentData/> */}
+
+{/* <UpdateEmployeeData/> */}
+
+{/* <InputeState/> */}
+
+<SearchInput/>
     </>
   )
 }
