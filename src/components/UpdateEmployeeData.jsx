@@ -31,7 +31,7 @@ const UpdateEmployeeData = () => {
                 <button
                     className="btn btn-primary"
                     onClick={updateEmployee}>
-                    Update Age
+                    Update Salary
                 </button>
 
             </div>
