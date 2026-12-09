@@ -12,6 +12,12 @@ import UpdateStudentData from './components/UpdateStudentData'
 import UpdateEmployeeData from './components/UpdateEmployeeData'
 import InputeState from './components/InputeState'
 import SearchInput from './components/SearchInput'
+import UseEffectExample from './components/UseEffectExample'
+import UseEffectWithDependencyArray from './components/UseEffectWithDependencyArray'
+import UseEffectEmptyArray from './components/UseEffectEmptyArray'
+import UseEffectDigitalClock from './components/UseEffectDigitalClock'
+import UseEffectApiFetch from './components/UseEffectApiFetch'
+import UseEffectFetchApi1 from './components/UseEffectFetchApi1'
 
 function App() {
  //what is useState in react?
@@ -56,7 +62,19 @@ function App() {
 
 {/* <InputeState/> */}
 
-<SearchInput/>
+{/* <SearchInput/> */}
+
+{/* <UseEffectExample/> */}
+
+{/* <UseEffectWithDependencyArray/> */}
+
+{/* <UseEffectEmptyArray/> */}
+
+{/* <UseEffectDigitalClock/> */}
+
+{/* <UseEffectApiFetch/> */}
+
+<UseEffectFetchApi1/>
     </>
   )
 }
