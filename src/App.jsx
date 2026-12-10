@@ -18,6 +18,7 @@ import UseEffectEmptyArray from './components/UseEffectEmptyArray'
 import UseEffectDigitalClock from './components/UseEffectDigitalClock'
 import UseEffectApiFetch from './components/UseEffectApiFetch'
 import UseEffectFetchApi1 from './components/UseEffectFetchApi1'
+import TimerExample from './components/TimerExample'
 
 function App() {
  //what is useState in react?
@@ -74,7 +75,9 @@ function App() {
 
 {/* <UseEffectApiFetch/> */}
 
-<UseEffectFetchApi1/>
+{/* <UseEffectFetchApi1/> */}
+
+<TimerExample/>
     </>
   )
 }
