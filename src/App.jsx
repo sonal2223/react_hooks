@@ -20,6 +20,8 @@ import UseEffectApiFetch from './components/UseEffectApiFetch'
 import UseEffectFetchApi1 from './components/UseEffectFetchApi1'
 import TimerExample from './components/TimerExample'
 import ControlledComponentuseState from './components/ControlledComponentuseState'
+import UncontrolledComponentsRef from './components/UncontrolledComponentsRef'
+import ConditionalStatements from './components/ConditionalStatements'
 
 function App() {
  //what is useState in react?
@@ -80,7 +82,12 @@ function App() {
 
 {/* <TimerExample/> */}
 
-<ControlledComponentuseState/>
+{/* <ControlledComponentuseState/> */}
+
+{/* <UncontrolledComponentsRef/> */}
+
+<ConditionalStatements/>
+
     </>
   )
 }
